@@ -1,0 +1,1 @@
+Graphs are generated here by `python3 analyze.py ...` after completing the five live traffic runs and collecting the s1 flow-counter deltas. No pre-filled plots are included because the source ZIP's existing plots were generated from a hard-coded dataset rather than the commented-out live experiment runner.
